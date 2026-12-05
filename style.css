@@ -97,3 +97,4 @@ footer{max-width:1200px;margin:auto;color:var(--muted);padding:32px 24px;border-
 .jobs .co{color:var(--muted);grid-column:1}
 .jobs .dt{grid-column:2;grid-row:1/span 2;color:var(--muted);font-size:.9rem;text-align:right;white-space:nowrap}
 @media(max-width:560px){.jobs li{grid-template-columns:1fr}.jobs .dt{grid-column:1;grid-row:auto;text-align:left}}
+.intro-video{display:block;width:100%;max-width:360px;aspect-ratio:9/16;object-fit:cover;background:#000;border-radius:6px;margin-bottom:20px}
